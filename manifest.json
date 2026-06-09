@@ -1,0 +1,28 @@
+{
+  "name": "Threadora - Your Crafting Companion",
+  "short_name": "Threadora",
+  "description": "Learn stitches, discover patterns, track projects, and grow your crafting skills.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#F6F1E9",
+  "theme_color": "#8B7355",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "categories": ["lifestyle", "education", "hobbies"],
+  "screenshots": [],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

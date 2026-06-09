@@ -1,0 +1,23 @@
+
+{
+  "achievements": [
+    { "id": "first-stitch", "name": "First Stitch", "emoji": "🏅", "description": "Complete your first lesson", "condition": "lessons", "threshold": 1 },
+    { "id": "first-plushie", "name": "First Plushie", "emoji": "🏅", "description": "Start an amigurumi project", "condition": "amigurumi", "threshold": 1 },
+    { "id": "granny-master", "name": "Granny Square Master", "emoji": "🏅", "description": "Complete the Granny Square lesson", "condition": "lesson", "lessonId": "granny-square" },
+    { "id": "amigurumi-artist", "name": "Amigurumi Artist", "emoji": "🏅", "description": "Complete 3 amigurumi lessons", "condition": "category", "categoryId": "amigurumi", "threshold": 3 },
+    { "id": "macrame-wizard", "name": "Macramé Wizard", "emoji": "🏅", "description": "Complete all macramé knot lessons", "condition": "category", "categoryId": "macrame", "threshold": 4 },
+    { "id": "tailoring-beginner", "name": "Tailoring Beginner", "emoji": "🏅", "description": "Complete first tailoring lesson", "condition": "category", "categoryId": "tailoring", "threshold": 1 },
+    { "id": "30-day-crafter", "name": "30 Day Crafter", "emoji": "🏅", "description": "Reach a 30-day craft streak", "condition": "streak", "threshold": 30 },
+    { "id": "stitch-explorer", "name": "Stitch Explorer", "emoji": "🏅", "description": "View 10 stitches in the library", "condition": "stitches_viewed", "threshold": 10 },
+    { "id": "pattern-collector", "name": "Pattern Collector", "emoji": "🏅", "description": "Save 5 patterns", "condition": "patterns_saved", "threshold": 5 },
+    { "id": "gallery-star", "name": "Gallery Star", "emoji": "🏅", "description": "Post to the community gallery", "condition": "gallery_posts", "threshold": 1 }
+  ],
+  "ranks": [
+    { "id": "beginner", "name": "Beginner Crafter", "emoji": "🌱", "minPoints": 0 },
+    { "id": "apprentice", "name": "Thread Apprentice", "emoji": "🧶", "minPoints": 50 },
+    { "id": "explorer", "name": "Pattern Explorer", "emoji": "✨", "minPoints": 150 },
+    { "id": "master", "name": "Master Stitcher", "emoji": "🪡", "minPoints": 300 },
+    { "id": "artist", "name": "Fiber Artist", "emoji": "👑", "minPoints": 500 }
+  ]
+}
+

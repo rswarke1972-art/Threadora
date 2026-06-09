@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Threadora - Your ultimate crafting companion. Learn stitches, track patterns, manage projects, and grow your skills.">
+    <meta name="theme-color" content="#8B7355">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Threadora">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <title>Threadora ?? - Your Crafting Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="nav-bar" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <button class="nav-logo" onclick="navigateTo('dashboard')" aria-label="Threadora Home">
+                    <span class="logo-icon">??</span>
+                    <span class="logo-text">Threadora</span>
+                </button>
+                <button class="nav-menu-btn" onclick="toggleNavMenu()" aria-label="Menu" aria-expanded="false">
+                    <span class="menu-icon"></span>
+                </button>
+            </div>
+            <div class="nav-menu" id="navMenu" role="menu">
+                <button class="nav-item" onclick="navigateTo('dashboard')" role="menuitem">?? Home</button>
+                <button class="nav-item" onclick="navigateTo('stitchlibrary')" role="menuitem">?? Stitch Library</button>
+                <button class="nav-item" onclick="navigateTo('patterns')" role="menuitem">?? Pattern Library</button>
+                <button class="nav-item" onclick="navigateTo('learning')" role="menuitem">?? Learning</button>
+                <button class="nav-item" onclick="navigateTo('projects')" role="menuitem">?? Projects</button>
+                <button class="nav-item" onclick="navigateTo('yarnstash')" role="menuitem">?? Yarn Stash</button>
+                <button class="nav-item" onclick="navigateTo('counters')" role="menuitem">?? Counters</button>
+                <button class="nav-item" onclick="navigateTo('progress')" role="menuitem">?? Progress</button>
+                <button class="nav-item" onclick="navigateTo('gallery')" role="menuitem">??? Gallery</button>
+                <button class="nav-item" onclick="navigateTo('settings')" role="menuitem">?? Settings</button>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContent">
+            <!-- Dashboard Section -->
+            <section id="dashboard-section" class="section active">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Welcome to Threadora ??</h1>
+                        <p class="tagline">Your ultimate crafting companion</p>
+                    </header>
+
+                    <!-- Quick Actions -->
+                    <div class="card quick-actions-card">
+                        <h2>Quick Actions</h2>
+                        <div class="quick-actions-grid">
+                            <button class="quick-action-btn" onclick="navigateTo('stitchlibrary')">
+                                <span class="quick-icon">??</span>
+                                <span class="quick-label">Browse Stitches</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="navigateTo('patterns')">
+                                <span class="quick-icon">??</span>
+                                <span class="quick-label">Find Patterns</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="navigateTo('projects')">
+                                <span class="quick-icon">??</span>
+                                <span class="quick-label">My Projects</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="navigateTo('craftmode')">
+                                <span class="quick-icon">??</span>
+                                <span class="quick-label">Craft Mode</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Progress Overview -->
+                    <div class="card progress-overview-card">
+                        <h2>Your Progress</h2>
+                        <div class="progress-stats">
+                            <div class="stat-item">
+                                <span class="stat-value" id="stitchesLearned">0</span>
+                                <span class="stat-label">Stitches Learned</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="patternsCompleted">0</span>
+                                <span class="stat-label">Patterns Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="craftingStreak">0</span>
+                                <span class="stat-label">Day Streak</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Patterns -->
+                    <div class="card featured-patterns-card">
+                        <h2>Featured Patterns</h2>
+                        <div class="featured-patterns-grid" id="featuredPatterns"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stitch Library Section -->
+            <section id="stitchlibrary-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Stitch Library ??</h1>
+                        <p class="tagline">Master every stitch, one at a time</p>
+                    </header>
+                    <div id="stitchLibraryContent"></div>
+                </div>
+            </section>
+
+            <!-- Pattern Library Section -->
+            <section id="patterns-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Pattern Library ??</h1>
+                        <p class="tagline">Find your next project</p>
+                    </header>
+                    <div id="patternLibraryContent"></div>
+                </div>
+            </section>
+
+            <!-- Learning Section -->
+            <section id="learning-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Learning Center ??</h1>
+                        <p class="tagline">Grow your crafting skills</p>
+                    </header>
+                    <div id="learningContent"></div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>My Projects ??</h1>
+                        <p class="tagline">Track your crafting journey</p>
+                    </header>
+                    <div id="projectsContent"></div>
+                </div>
+            </section>
+
+            <!-- Yarn Stash Section -->
+            <section id="yarnstash-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Yarn Stash ??</h1>
+                        <p class="tagline">Manage your yarn collection</p>
+                    </header>
+                    <div id="yarnStashContent"></div>
+                </div>
+            </section>
+
+            <!-- Counters Section -->
+            <section id="counters-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Counters ??</h1>
+                        <p class="tagline">Track rows, rounds, and repeats</p>
+                    </header>
+                    <div id="countersContent"></div>
+                </div>
+            </section>
+
+            <!-- Progress Section -->
+            <section id="progress-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Progress ??</h1>
+                        <p class="tagline">See how far you've come</p>
+                    </header>
+                    <div id="progressContent"></div>
+                </div>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Gallery ???</h1>
+                        <p class="tagline">Share your creations</p>
+                    </header>
+                    <div id="galleryContent"></div>
+                </div>
+            </section>
+
+            <!-- Settings Section -->
+            <section id="settings-section" class="section">
+                <div class="container">
+                    <header class="section-header">
+                        <h1>Settings ??</h1>
+                        <p class="tagline">Customize your experience</p>
+                    </header>
+                    <div id="settingsContent"></div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PWA Install Popup -->
+        <div id="pwa-install-popup" class="pwa-popup hidden" role="dialog" aria-labelledby="pwa-title">
+            <div class="pwa-popup-content card">
+                <div class="pwa-popup-header">
+                    <span class="pwa-popup-icon">??</span>
+                    <h2 id="pwa-title">Install Threadora</h2>
+                </div>
+                <ul class="pwa-benefits">
+                    <li>? Faster access from home screen</li>
+                    <li>?? Full stitch library offline</li>
+                    <li>?? Distraction-free craft mode</li>
+                    <li>?? Keep your streak anywhere</li>
+                </ul>
+                <div class="pwa-popup-actions">
+                    <button type="button" id="btn-pwa-install" class="btn btn-primary btn-block">Install Now</button>
+                    <button type="button" id="btn-pwa-later" class="btn btn-ghost btn-block">Maybe Later</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="mobile.js"></script>
+    <script src="stitchlibrary.js"></script>
+    <script src="patterns.js"></script>
+    <script src="learning.js"></script>
+    <script src="projects.js"></script>
+    <script src="yarnstash.js"></script>
+    <script src="counters.js"></script>
+    <script src="progress.js"></script>
+    <script src="gallery.js"></script>
+    <script src="settings.js"></script>
+    <script src="craftmode.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="amigurumi.js"></script>
+    <script src="crossstitch.js"></script>
+    <script src="embroidery.js"></script>
+    <script src="macrame.js"></script>
+    <script src="tailoring.js"></script>
+    <script src="glossary.js"></script>
+    <script src="search.js"></script>
+    <script src="planner.js"></script>
+    <script src="auth.js"></script>
+    <script src="firebase.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+{
+  "categories": [
+    {
+      "id": "crochet",
+      "name": "Crochet",
+      "emoji": "🧶",
+      "lessons": [
+        { "id": "holding-yarn", "name": "Holding Yarn", "order": 1 },
+        { "id": "chain-stitch", "name": "Chain Stitch", "order": 2 },
+        { "id": "slip-stitch", "name": "Slip Stitch", "order": 3 },
+        { "id": "single-crochet", "name": "Single Crochet", "order": 4 },
+        { "id": "double-crochet", "name": "Double Crochet", "order": 5 },
+        { "id": "granny-square", "name": "Granny Square", "order": 6 },
+        { "id": "wearable-projects", "name": "Wearable Projects", "order": 7 }
+      ]
+    },
+    {
+      "id": "knitting",
+      "name": "Knitting",
+      "emoji": "🪡",
+      "lessons": [
+        { "id": "cast-on", "name": "Cast On", "order": 1 },
+        { "id": "knit-stitch", "name": "Knit Stitch", "order": 2 },
+        { "id": "purl-stitch", "name": "Purl Stitch", "order": 3 },
+        { "id": "bind-off", "name": "Bind Off", "order": 4 },
+        { "id": "ribbing", "name": "Ribbing", "order": 5 },
+        { "id": "cable-knit", "name": "Cable Knitting", "order": 6 }
+      ]
+    },
+    {
+      "id": "amigurumi",
+      "name": "Amigurumi",
+      "emoji": "🐻",
+      "lessons": [
+        { "id": "magic-ring", "name": "Magic Ring", "order": 1 },
+        { "id": "invisible-decrease", "name": "Invisible Decrease", "order": 2 },
+        { "id": "stuffing", "name": "Stuffing Techniques", "order": 3 },
+        { "id": "safety-eyes", "name": "Safety Eyes", "order": 4 },
+        { "id": "first-plushie", "name": "First Plushie", "order": 5 }
+      ]
+    },
+    {
+      "id": "loom-knitting",
+      "name": "Loom Knitting",
+      "emoji": "🧦",
+      "lessons": [
+        { "id": "loom-setup", "name": "Loom Setup", "order": 1 },
+        { "id": "e-wrap", "name": "E-Wrap Stitch", "order": 2 },
+        { "id": "loom-hat", "name": "Simple Loom Hat", "order": 3 }
+      ]
+    },
+    {
+      "id": "macrame",
+      "name": "Macramé",
+      "emoji": "🪢",
+      "lessons": [
+        { "id": "larks-head", "name": "Lark's Head Knot", "order": 1 },
+        { "id": "square-knot", "name": "Square Knot", "order": 2 },
+        { "id": "spiral-knot", "name": "Spiral Knot", "order": 3 },
+        { "id": "half-hitch", "name": "Half Hitch", "order": 4 },
+        { "id": "wall-hanging", "name": "Wall Hanging", "order": 5 }
+      ]
+    },
+    {
+      "id": "embroidery",
+      "name": "Embroidery",
+      "emoji": "🌸",
+      "lessons": [
+        { "id": "hoop-setup", "name": "Hoop Setup", "order": 1 },
+        { "id": "running-stitch", "name": "Running Stitch", "order": 2 },
+        { "id": "backstitch", "name": "Backstitch", "order": 3 },
+        { "id": "satin-stitch", "name": "Satin Stitch", "order": 4 },
+        { "id": "french-knot", "name": "French Knot", "order": 5 }
+      ]
+    },
+    {
+      "id": "cross-stitch",
+      "name": "Cross Stitch",
+      "emoji": "❌",
+      "lessons": [
+        { "id": "aida-fabric", "name": "Aida Fabric Basics", "order": 1 },
+        { "id": "cross-stitch-x", "name": "The X Stitch", "order": 2 },
+        { "id": "backstitch-outline", "name": "Backstitch Outline", "order": 3 },
+        { "id": "framing", "name": "Framing Finished Work", "order": 4 }
+      ]
+    },
+    {
+      "id": "hand-sewing",
+      "name": "Hand Sewing",
+      "emoji": "🪡",
+      "lessons": [
+        { "id": "thread-needle", "name": "Thread a Needle", "order": 1 },
+        { "id": "running-stitch-sew", "name": "Running Stitch", "order": 2 },
+        { "id": "whip-stitch", "name": "Whip Stitch", "order": 3 },
+        { "id": "slip-stitch-sew", "name": "Slip Stitch", "order": 4 }
+      ]
+    },
+    {
+      "id": "machine-sewing",
+      "name": "Machine Sewing",
+      "emoji": "🧵",
+      "lessons": [
+        { "id": "machine-thread", "name": "Thread Your Machine", "order": 1 },
+        { "id": "straight-stitch", "name": "Straight Stitch", "order": 2 },
+        { "id": "zigzag", "name": "Zigzag Stitch", "order": 3 },
+        { "id": "simple-seam", "name": "Simple Seam", "order": 4 }
+      ]
+    },
+    {
+      "id": "tailoring",
+      "name": "Tailoring",
+      "emoji": "👗",
+      "lessons": [
+        { "id": "take-measurements", "name": "Take Measurements", "order": 1 },
+        { "id": "shorten-sleeves", "name": "Shorten Sleeves", "order": 2 },
+        { "id": "take-in-seam", "name": "Take In Side Seams", "order": 3 },
+        { "id": "add-dart", "name": "Add Darts", "order": 4 }
+      ]
+    },
+    {
+      "id": "clothing-repair",
+      "name": "Clothing Repair",
+      "emoji": "🔧",
+      "lessons": [
+        { "id": "sew-button", "name": "Sew a Button", "order": 1 },
+        { "id": "patch-hole", "name": "Patch a Hole", "order": 2 },
+        { "id": "fix-zipper", "name": "Fix a Zipper", "order": 3 },
+        { "id": "mend-hem", "name": "Mend a Hem", "order": 4 }
+      ]
+    }
+  ],
+  "quotes": [
+    "One stitch at a time 🧶",
+    "Every master was once a beginner.",
+    "Crafting is love made visible.",
+    "Slow stitches, cozy moments.",
+    "Your hands create something beautiful.",
+    "Progress, not perfection.",
+    "Warm yarn, warm heart.",
+    "Stitch away the stress.",
+    "Today's small square is tomorrow's blanket.",
+    "Made with love, one loop at a time."
+  ]
+}
+

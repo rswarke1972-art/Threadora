@@ -1,0 +1,254 @@
+
+{
+  "stitches": [
+    {
+      "id": "magic-ring",
+      "name": "Magic Ring",
+      "category": "crochet",
+      "difficulty": "intermediate",
+      "emoji": "⭕",
+      "video": "videos/Magic-Ring.mp4",
+      "steps": [
+        "Wrap yarn around two fingers twice, leaving a 6-inch tail.",
+        "Insert hook under both loops, yarn over, pull up one loop.",
+        "Chain 1 to secure (does not count as a stitch in amigurumi).",
+        "Work desired number of single crochets into the ring.",
+        "Pull the tail tight to close the center completely.",
+        "Slip stitch to first sc or continue in spiral rounds."
+      ],
+      "mistakes": ["Ring doesn't close — pull tail firmly before continuing.", "Stitches twist — keep ring flat on your finger.", "Hole in center — add one more sc before tightening."],
+      "tips": ["Practice with thicker yarn first.", "Use a stitch marker for round 1.", "The tail closes the hole — never weave it in too early."],
+      "materials": ["Worsted weight yarn", "4.0mm crochet hook", "Stitch marker"]
+    },
+    {
+      "id": "single-crochet",
+      "name": "Single Crochet",
+      "category": "crochet",
+      "difficulty": "beginner",
+      "emoji": "🧶",
+      "steps": [
+        "Insert hook into next stitch.",
+        "Yarn over, pull up a loop (2 loops on hook).",
+        "Yarn over, pull through both loops."
+      ],
+      "mistakes": ["Working too tight — relax your grip.", "Missing the last stitch of a row — count carefully.", "Twisted foundation — check chain isn't spiraled."],
+      "tips": ["Keep consistent tension for even fabric.", "Turn work at end of flat rows.", "Abbreviation: sc"],
+      "materials": ["Yarn of choice", "Appropriate hook size"]
+    },
+    {
+      "id": "double-crochet",
+      "name": "Double Crochet",
+      "category": "crochet",
+      "difficulty": "beginner",
+      "emoji": "🪡",
+      "steps": [
+        "Yarn over, insert hook into stitch.",
+        "Yarn over, pull up a loop (3 loops on hook).",
+        "Yarn over, pull through 2 loops (2 remain).",
+        "Yarn over, pull through remaining 2 loops."
+      ],
+      "mistakes": ["Forgetting the initial yarn over.", "Uneven height — count turning chains.", "Gaps at row edges — chain counts as first dc."],
+      "tips": ["Chain 3 typically counts as first dc in a row.", "Taller and faster than single crochet.", "Abbreviation: dc"],
+      "materials": ["Medium weight yarn", "5.0mm hook recommended"]
+    },
+    {
+      "id": "treble-crochet",
+      "name": "Treble Crochet",
+      "category": "crochet",
+      "difficulty": "intermediate",
+      "emoji": "✨",
+      "steps": [
+        "Yarn over twice, insert hook into stitch.",
+        "Yarn over, pull up a loop (4 loops on hook).",
+        "Yarn over, pull through 2 loops (3 remain).",
+        "Yarn over, pull through 2 loops (2 remain).",
+        "Yarn over, pull through last 2 loops."
+      ],
+      "mistakes": ["Wrong number of yarn overs at start.", "Loose edges — block when finished."],
+      "tips": ["Great for lacy, open fabric.", "Abbreviation: tr or tc"],
+      "materials": ["DK or worsted yarn", "5.5mm hook"]
+    },
+    {
+      "id": "granny-square",
+      "name": "Granny Square",
+      "category": "crochet",
+      "difficulty": "intermediate",
+      "emoji": "🟪",
+      "steps": [
+        "Chain 4, slip stitch to form ring (or magic ring).",
+        "Round 1: Ch 3, 2 dc in ring, ch 2, (3 dc, ch 2) three times, join.",
+        "Round 2: Slip stitch to corner space, ch 3, 2 dc, ch 2, 3 dc in same corner.",
+        "Work (3 dc, ch 2, 3 dc) in each corner space around.",
+        "Continue adding rounds, working clusters in side spaces and corners."
+      ],
+      "mistakes": ["Corners too tight — always ch 2 in corners.", "Square won't lay flat — block aggressively.", "Uneven sides — count clusters per side."],
+      "tips": ["Change colors each round for classic look.", "Join squares with slip stitch or whip stitch.", "Foundation of countless blankets!"],
+      "materials": ["Worsted yarn in multiple colors", "5.0mm hook", "Tapestry needle"]
+    },
+    {
+      "id": "knit-stitch",
+      "name": "Knit Stitch",
+      "category": "knitting",
+      "difficulty": "beginner",
+      "emoji": "🧵",
+      "steps": [
+        "Hold needle with cast-on stitches in left hand.",
+        "Insert right needle into first stitch front to back.",
+        "Wrap yarn counterclockwise around right needle.",
+        "Draw loop through stitch, slip old stitch off left needle."
+      ],
+      "mistakes": ["Twisted stitches — insert needle correctly.", "Too tight — let yarn flow freely.", "Splitting yarn — aim for whole stitch."],
+      "tips": ["Practice with smooth, light-colored yarn.", "Keep even tension on every stitch."],
+      "materials": ["Knitting needles", "Worsted yarn"]
+    },
+    {
+      "id": "purl-stitch",
+      "name": "Purl Stitch",
+      "category": "knitting",
+      "difficulty": "beginner",
+      "emoji": "🪢",
+      "steps": [
+        "Bring yarn to front of work.",
+        "Insert right needle into first stitch back to front.",
+        "Wrap yarn counterclockwise around right needle.",
+        "Draw loop through, slip old stitch off."
+      ],
+      "mistakes": ["Forgetting to move yarn to front.", "Confusing knit and purl — remember 'knit through the front door'."],
+      "tips": ["Combines with knit for ribbing and stockinette.", "Same yarn wrap direction as knit."],
+      "materials": ["Knitting needles", "Yarn"]
+    },
+    {
+      "id": "cable-knit",
+      "name": "Cable Knitting",
+      "category": "knitting",
+      "difficulty": "advanced",
+      "emoji": "🔗",
+      "steps": [
+        "Work background in stockinette or reverse stockinette.",
+        "When cable row arrives, slip 2-4 stitches to cable needle.",
+        "Hold cable needle to front (left twist) or back (right twist).",
+        "Knit the next stitches from left needle.",
+        "Knit slipped stitches from cable needle."
+      ],
+      "mistakes": ["Cable needle falls out — use clip style.", "Twisted cable — hold needle consistently front or back."],
+      "tips": ["Use a cable needle one size smaller.", "Practice 4-stitch cables first."],
+      "materials": ["Cable needle", "Worsted wool", "5.0mm needles"]
+    },
+    {
+      "id": "satin-stitch",
+      "name": "Satin Stitch",
+      "category": "embroidery",
+      "difficulty": "beginner",
+      "emoji": "💫",
+      "steps": [
+        "Outline shape with backstitch or split stitch.",
+        "Bring needle up at one edge of shape.",
+        "Insert needle directly opposite on other edge in one smooth stitch.",
+        "Place next stitch right beside previous — no gaps.",
+        "Fill entire area with parallel stitches."
+      ],
+      "mistakes": ["Stitches too long — keep under 1/2 inch.", "Fabric puckers — use embroidery hoop.", "Gaps showing — pack stitches tighter."],
+      "tips": ["Work from center outward for large shapes.", "Use fewer strands for fine detail.", "Perfect for leaves and petals."],
+      "materials": ["Embroidery floss", "Crewel needle", "Linena or cotton fabric", "Hoop"]
+    },
+    {
+      "id": "stem-stitch",
+      "name": "Stem Stitch",
+      "category": "embroidery",
+      "difficulty": "beginner",
+      "emoji": "🌿",
+      "steps": [
+        "Bring needle up at start of line.",
+        "Insert needle slightly ahead and to the side, pull through.",
+        "Come up halfway back along the line — needle always emerges on one side.",
+        "Repeat, keeping stitches even for smooth curve."
+      ],
+      "mistakes": ["Uneven line — mark guide lightly in pencil.", "Twisted thread — let needle hang to untwist."],
+      "tips": ["Ideal for stems, outlines, and lettering.", "Vary length for thick vs thin lines."],
+      "materials": ["Embroidery floss (2-3 strands)", "Sharp needle"]
+    },
+    {
+      "id": "french-knot",
+      "name": "French Knot",
+      "category": "embroidery",
+      "difficulty": "intermediate",
+      "emoji": "⚫",
+      "steps": [
+        "Bring needle up where knot is wanted.",
+        "Wrap thread around needle 2-3 times (not too tight).",
+        "Insert needle close to entry point, not in same hole.",
+        "Hold wraps with thumb while pulling needle through to back.",
+        "Gently tighten until a small knot forms on surface."
+      ],
+      "mistakes": ["Knot pulls through — don't insert in same hole.", "Too big — use fewer wraps.", "Knot disappears — leave tiny tail on surface."],
+      "tips": ["Practice on scrap fabric first.", "Two wraps for small dots, three for larger.", "Great for flower centers and eyes."],
+      "materials": ["Embroidery floss (1-2 strands)", "Crewel needle with small eye"]
+    },
+    {
+      "id": "lazy-daisy",
+      "name": "Lazy Daisy",
+      "category": "embroidery",
+      "difficulty": "beginner",
+      "emoji": "🌸",
+      "steps": [
+        "Bring needle up at petal base.",
+        "Insert needle at petal tip, leave loop on surface.",
+        "Bring needle up inside loop at base, tacking it down.",
+        "Pull gently to form petal shape.",
+        "Repeat for each petal around center."
+      ],
+      "mistakes": ["Loop too loose — tack down close to base.", "Petal pulls out — secure tack stitch firmly."],
+      "tips": ["Add French knot in center.", "Vary loop length for natural petals."],
+      "materials": ["Embroidery floss", "Hoop", "Fabric"]
+    },
+    {
+      "id": "square-knot",
+      "name": "Square Knot",
+      "category": "macrame",
+      "difficulty": "beginner",
+      "emoji": "🪢",
+      "steps": [
+        "Mount 4 cords on dowel — outer two are working cords.",
+        "Left working cord goes over center, under right working cord.",
+        "Right working cord goes under centers, up through left loop — tighten.",
+        "Mirror: right over center, left under and through — tighten.",
+        "One square knot complete after both halves."
+      ],
+      "mistakes": ["Knot spirals — complete both halves.", "Uneven tension — pull each half equally."],
+      "tips": ["Foundation of most macramé projects.", "Use cotton cord 3-5mm for beginners."],
+      "materials": ["Macramé cord", "Wooden dowel or ring"]
+    },
+    {
+      "id": "spiral-knot",
+      "name": "Spiral Knot",
+      "category": "macrame",
+      "difficulty": "beginner",
+      "emoji": "🌀",
+      "steps": [
+        "Use 4 cords — 2 center fillers, 2 working cords.",
+        "Repeat only the FIRST half of a square knot many times.",
+        "Never do the second half — this creates the spiral.",
+        "Rotate work occasionally for even twist."
+      ],
+      "mistakes": ["Accidentally completing square knot halves.", "Spiral uneven — keep tension consistent."],
+      "tips": ["Beautiful for plant hangers and bracelets.", "Alternate direction for S and Z spirals."],
+      "materials": ["3-4mm cotton cord", "Ring or dowel"]
+    },
+    {
+      "id": "half-hitch",
+      "name": "Half Hitch",
+      "category": "macrame",
+      "difficulty": "intermediate",
+      "emoji": "〰️",
+      "steps": [
+        "One cord is the filler (held taut).",
+        "Working cord passes over filler, loop around, up through.",
+        "Pull snug — this is one half hitch.",
+        "Repeat in same direction for row, or alternate for variety."
+      ],
+      "mistakes": ["Confusing with lark's head — half hitch uses one filler.", "Too loose — snug each hitch."],
+      "tips": ["Building block for netting and fringe."],
+      "materials": ["Macramé cord"]
+    }
+  ]
+}
