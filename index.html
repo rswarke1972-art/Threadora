@@ -1,251 +1,408 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="Threadora - Your ultimate crafting companion. Learn stitches, track patterns, manage projects, and grow your skills.">
-    <meta name="theme-color" content="#8B7355">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="Threadora">
-    <link rel="manifest" href="./manifest.json">
-    <link rel="apple-touch-icon" href="./icons/icon-192.png">
-    <title>Threadora ?? - Your Crafting Companion</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">
+  <meta name="description" content="Threadora — Craft Beautifully, One Stitch at a Time. Premium fiber arts learning for crochet, knitting, amigurumi, and more.">
+  <meta name="theme-color" content="#F8D7DA">
+  <title>Threadora — Craft Beautifully, One Stitch at a Time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧶</text></svg>">
 </head>
 <body>
-    <div id="app">
-        <!-- Navigation -->
-        <nav class="nav-bar" role="navigation" aria-label="Main navigation">
-            <div class="nav-container">
-                <button class="nav-logo" onclick="navigateTo('dashboard')" aria-label="Threadora Home">
-                    <span class="logo-icon">??</span>
-                    <span class="logo-text">Threadora</span>
-                </button>
-                <button class="nav-menu-btn" onclick="toggleNavMenu()" aria-label="Menu" aria-expanded="false">
-                    <span class="menu-icon"></span>
-                </button>
-            </div>
-            <div class="nav-menu" id="navMenu" role="menu">
-                <button class="nav-item" onclick="navigateTo('dashboard')" role="menuitem">?? Home</button>
-                <button class="nav-item" onclick="navigateTo('stitchlibrary')" role="menuitem">?? Stitch Library</button>
-                <button class="nav-item" onclick="navigateTo('patterns')" role="menuitem">?? Pattern Library</button>
-                <button class="nav-item" onclick="navigateTo('learning')" role="menuitem">?? Learning</button>
-                <button class="nav-item" onclick="navigateTo('projects')" role="menuitem">?? Projects</button>
-                <button class="nav-item" onclick="navigateTo('yarnstash')" role="menuitem">?? Yarn Stash</button>
-                <button class="nav-item" onclick="navigateTo('counters')" role="menuitem">?? Counters</button>
-                <button class="nav-item" onclick="navigateTo('progress')" role="menuitem">?? Progress</button>
-                <button class="nav-item" onclick="navigateTo('gallery')" role="menuitem">??? Gallery</button>
-                <button class="nav-item" onclick="navigateTo('settings')" role="menuitem">?? Settings</button>
-            </div>
-        </nav>
-
-        <!-- Main Content Area -->
-        <main class="main-content" id="mainContent">
-            <!-- Dashboard Section -->
-            <section id="dashboard-section" class="section active">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Welcome to Threadora ??</h1>
-                        <p class="tagline">Your ultimate crafting companion</p>
-                    </header>
-
-                    <!-- Quick Actions -->
-                    <div class="card quick-actions-card">
-                        <h2>Quick Actions</h2>
-                        <div class="quick-actions-grid">
-                            <button class="quick-action-btn" onclick="navigateTo('stitchlibrary')">
-                                <span class="quick-icon">??</span>
-                                <span class="quick-label">Browse Stitches</span>
-                            </button>
-                            <button class="quick-action-btn" onclick="navigateTo('patterns')">
-                                <span class="quick-icon">??</span>
-                                <span class="quick-label">Find Patterns</span>
-                            </button>
-                            <button class="quick-action-btn" onclick="navigateTo('projects')">
-                                <span class="quick-icon">??</span>
-                                <span class="quick-label">My Projects</span>
-                            </button>
-                            <button class="quick-action-btn" onclick="navigateTo('craftmode')">
-                                <span class="quick-icon">??</span>
-                                <span class="quick-label">Craft Mode</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Progress Overview -->
-                    <div class="card progress-overview-card">
-                        <h2>Your Progress</h2>
-                        <div class="progress-stats">
-                            <div class="stat-item">
-                                <span class="stat-value" id="stitchesLearned">0</span>
-                                <span class="stat-label">Stitches Learned</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value" id="patternsCompleted">0</span>
-                                <span class="stat-label">Patterns Completed</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value" id="craftingStreak">0</span>
-                                <span class="stat-label">Day Streak</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Featured Patterns -->
-                    <div class="card featured-patterns-card">
-                        <h2>Featured Patterns</h2>
-                        <div class="featured-patterns-grid" id="featuredPatterns"></div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Stitch Library Section -->
-            <section id="stitchlibrary-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Stitch Library ??</h1>
-                        <p class="tagline">Master every stitch, one at a time</p>
-                    </header>
-                    <div id="stitchLibraryContent"></div>
-                </div>
-            </section>
-
-            <!-- Pattern Library Section -->
-            <section id="patterns-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Pattern Library ??</h1>
-                        <p class="tagline">Find your next project</p>
-                    </header>
-                    <div id="patternLibraryContent"></div>
-                </div>
-            </section>
-
-            <!-- Learning Section -->
-            <section id="learning-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Learning Center ??</h1>
-                        <p class="tagline">Grow your crafting skills</p>
-                    </header>
-                    <div id="learningContent"></div>
-                </div>
-            </section>
-
-            <!-- Projects Section -->
-            <section id="projects-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>My Projects ??</h1>
-                        <p class="tagline">Track your crafting journey</p>
-                    </header>
-                    <div id="projectsContent"></div>
-                </div>
-            </section>
-
-            <!-- Yarn Stash Section -->
-            <section id="yarnstash-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Yarn Stash ??</h1>
-                        <p class="tagline">Manage your yarn collection</p>
-                    </header>
-                    <div id="yarnStashContent"></div>
-                </div>
-            </section>
-
-            <!-- Counters Section -->
-            <section id="counters-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Counters ??</h1>
-                        <p class="tagline">Track rows, rounds, and repeats</p>
-                    </header>
-                    <div id="countersContent"></div>
-                </div>
-            </section>
-
-            <!-- Progress Section -->
-            <section id="progress-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Progress ??</h1>
-                        <p class="tagline">See how far you've come</p>
-                    </header>
-                    <div id="progressContent"></div>
-                </div>
-            </section>
-
-            <!-- Gallery Section -->
-            <section id="gallery-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Gallery ???</h1>
-                        <p class="tagline">Share your creations</p>
-                    </header>
-                    <div id="galleryContent"></div>
-                </div>
-            </section>
-
-            <!-- Settings Section -->
-            <section id="settings-section" class="section">
-                <div class="container">
-                    <header class="section-header">
-                        <h1>Settings ??</h1>
-                        <p class="tagline">Customize your experience</p>
-                    </header>
-                    <div id="settingsContent"></div>
-                </div>
-            </section>
-        </main>
-
-        <!-- PWA Install Popup -->
-        <div id="pwa-install-popup" class="pwa-popup hidden" role="dialog" aria-labelledby="pwa-title">
-            <div class="pwa-popup-content card">
-                <div class="pwa-popup-header">
-                    <span class="pwa-popup-icon">??</span>
-                    <h2 id="pwa-title">Install Threadora</h2>
-                </div>
-                <ul class="pwa-benefits">
-                    <li>? Faster access from home screen</li>
-                    <li>?? Full stitch library offline</li>
-                    <li>?? Distraction-free craft mode</li>
-                    <li>?? Keep your streak anywhere</li>
-                </ul>
-                <div class="pwa-popup-actions">
-                    <button type="button" id="btn-pwa-install" class="btn btn-primary btn-block">Install Now</button>
-                    <button type="button" id="btn-pwa-later" class="btn btn-ghost btn-block">Maybe Later</button>
-                </div>
-            </div>
-        </div>
+  <div id="app" class="app">
+    <!-- Auth overlay -->
+    <div id="auth-overlay" class="auth-overlay hidden" aria-hidden="true">
+      <div class="auth-modal card">
+        <button type="button" class="auth-close btn-icon" aria-label="Close">&times;</button>
+        <h2 class="auth-title">Welcome to Threadora</h2>
+        <p class="auth-sub">Sign in to sync your craft journey across devices</p>
+        <form id="auth-form" class="auth-form">
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" required placeholder="you@email.com" autocomplete="email">
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" required placeholder="••••••••" minlength="6" autocomplete="current-password">
+          <button type="submit" class="btn btn-primary btn-block" id="auth-submit">Sign In</button>
+        </form>
+        <p class="auth-toggle">Don't have an account? <button type="button" id="auth-toggle-mode" class="link-btn">Create one</button></p>
+        <p class="auth-guest"><button type="button" id="auth-guest" class="link-btn">Continue as Guest</button></p>
+        <p id="auth-error" class="auth-error hidden" role="alert"></p>
+      </div>
     </div>
 
-    <!-- Scripts -->
-    <script src="mobile.js"></script>
-    <script src="stitchlibrary.js"></script>
-    <script src="patterns.js"></script>
-    <script src="learning.js"></script>
-    <script src="projects.js"></script>
-    <script src="yarnstash.js"></script>
-    <script src="counters.js"></script>
-    <script src="progress.js"></script>
-    <script src="gallery.js"></script>
-    <script src="settings.js"></script>
-    <script src="craftmode.js"></script>
-    <script src="dashboard.js"></script>
-    <script src="amigurumi.js"></script>
-    <script src="crossstitch.js"></script>
-    <script src="embroidery.js"></script>
-    <script src="macrame.js"></script>
-    <script src="tailoring.js"></script>
-    <script src="glossary.js"></script>
-    <script src="search.js"></script>
-    <script src="planner.js"></script>
-    <script src="auth.js"></script>
-    <script src="firebase.js"></script>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <button type="button" class="logo-btn" data-nav="home" aria-label="Home">
+          <span class="logo-emoji">🧶</span>
+          <span class="logo-text">Threadora</span>
+        </button>
+        <p class="tagline">Craft Beautifully, One Stitch at a Time.</p>
+        <div class="header-actions">
+          <button type="button" id="btn-install" class="btn btn-primary btn-sm hidden">📥 Install</button>
+          <button type="button" id="btn-streak" class="header-pill" aria-label="Craft streak">
+            <span id="header-streak">0</span> 🔥
+          </button>
+          <button type="button" id="btn-auth" class="btn btn-ghost btn-sm" aria-label="Account">Account</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="main" id="main-content">
+      <!-- HOME / DASHBOARD -->
+      <section id="view-home" class="view active" data-view="home">
+        <div id="dashboard-root"></div>
+      </section>
+
+      <!-- LEARN -->
+      <section id="view-learn" class="view" data-view="learn">
+        <div class="view-header">
+          <h1>Learning Paths</h1>
+          <p>Beginner to advanced across every fiber art</p>
+        </div>
+        <div id="learning-root"></div>
+      </section>
+
+      <!-- STITCH LIBRARY -->
+      <section id="view-stitches" class="view" data-view="stitches">
+        <div class="view-header">
+          <h1>Stitch Library</h1>
+          <p>Searchable encyclopedia of stitches & knots</p>
+        </div>
+        <div id="stitch-library-root"></div>
+      </section>
+
+      <!-- PATTERNS -->
+      <section id="view-patterns" class="view" data-view="patterns">
+        <div class="view-header">
+          <h1>Pattern Library</h1>
+          <p>Discover your next cozy project</p>
+        </div>
+        <div id="patterns-root"></div>
+      </section>
+
+      <!-- AMIGURUMI -->
+      <section id="view-amigurumi" class="view" data-view="amigurumi">
+        <div class="view-header">
+          <h1>Amigurumi Hub</h1>
+          <p>Cute plushies, one stitch at a time 🐻</p>
+        </div>
+        <div id="amigurumi-root"></div>
+      </section>
+
+      <!-- MACRAMÉ -->
+      <section id="view-macrame" class="view" data-view="macrame">
+        <div class="view-header">
+          <h1>Macramé Studio</h1>
+          <p>Learn knots visually</p>
+        </div>
+        <div id="macrame-root"></div>
+      </section>
+
+      <!-- CROSS STITCH -->
+      <section id="view-crossstitch" class="view" data-view="crossstitch">
+        <div class="view-header">
+          <h1>Cross Stitch Designer</h1>
+          <p>Turn any image into a stitch pattern</p>
+        </div>
+        <div id="crossstitch-root"></div>
+      </section>
+
+      <!-- TAILORING -->
+      <section id="view-tailoring" class="view" data-view="tailoring">
+        <div class="view-header">
+          <h1>Sewing & Tailoring Academy</h1>
+          <p>Fix, alter, and create with confidence</p>
+        </div>
+        <div id="tailoring-root"></div>
+      </section>
+
+      <!-- PROGRESS -->
+      <section id="view-progress" class="view" data-view="progress">
+        <div class="view-header">
+          <h1>Skill Progress</h1>
+          <p>Track your fiber arts journey</p>
+        </div>
+        <div id="progress-root"></div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section id="view-achievements" class="view" data-view="achievements">
+        <div class="view-header">
+          <h1>Achievements</h1>
+          <p>Unlock badges as you craft</p>
+        </div>
+        <div id="achievements-root"></div>
+      </section>
+
+      <!-- PLANNER -->
+      <section id="view-planner" class="view" data-view="planner">
+        <div class="view-header">
+          <h1>Project Planner</h1>
+          <p>Smart recommendations for your next make</p>
+        </div>
+        <div id="planner-root"></div>
+      </section>
+
+      <!-- CRAFT MODE -->
+      <section id="view-craftmode" class="view" data-view="craftmode">
+        <div id="craftmode-root"></div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="view-gallery" class="view" data-view="gallery">
+        <div class="view-header">
+          <h1>Community Gallery</h1>
+          <p>Share inspiration with fellow crafters</p>
+        </div>
+        <div id="gallery-root"></div>
+      </section>
+
+      <!-- TOOLS -->
+      <section id="view-tools" class="view" data-view="tools">
+        <div class="view-header">
+          <h1>Craft Tools</h1>
+          <p>Yarn calculator, stitch counter & more</p>
+        </div>
+        <div id="tools-root">
+          <div class="tools-grid">
+            <article class="card tool-card" id="yarn-calculator-card">
+              <h3>🧵 Yarn Calculator</h3>
+              <p>Estimate yarn needed for your project</p>
+              <form id="yarn-calc-form" class="tool-form">
+                <label>Project type</label>
+                <select id="yarn-project">
+                  <option value="scarf">Scarf</option>
+                  <option value="blanket">Blanket</option>
+                  <option value="hat">Hat</option>
+                  <option value="amigurumi">Amigurumi</option>
+                  <option value="bag">Tote Bag</option>
+                </select>
+                <label>Size</label>
+                <select id="yarn-size">
+                  <option value="small">Small</option>
+                  <option value="medium" selected>Medium</option>
+                  <option value="large">Large</option>
+                </select>
+                <label>Yarn weight</label>
+                <select id="yarn-weight">
+                  <option value="fingering">Fingering</option>
+                  <option value="dk" selected>DK</option>
+                  <option value="worsted">Worsted</option>
+                  <option value="bulky">Bulky</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Calculate</button>
+              </form>
+              <div id="yarn-result" class="yarn-result hidden"></div>
+            </article>
+            <article class="card tool-card" id="stitch-counter-card">
+              <h3>🔢 Stitch Counter</h3>
+              <p>Large tap button while you craft</p>
+              <div class="stitch-counter-display">
+                <span id="stitch-count">0</span>
+                <span class="stitch-label">stitches</span>
+              </div>
+              <button type="button" id="stitch-plus" class="btn btn-primary btn-counter">+1 Stitch</button>
+              <button type="button" id="stitch-reset" class="btn btn-ghost">Reset</button>
+            </article>
+            <article class="card tool-card" id="unit-converter-card">
+              <h3>📏 Unit Converter</h3>
+              <p>Metric vs Imperial & Hook/Needle sizes</p>
+              <form id="unit-converter-form" class="tool-form">
+                <div class="grid-2">
+                  <div>
+                    <label>From</label>
+                    <select id="convert-from">
+                      <option value="mm">Millimeters (mm)</option>
+                      <option value="cm">Centimeters (cm)</option>
+                      <option value="m">Meters (m)</option>
+                      <option value="inch">Inches (in)</option>
+                      <option value="foot">Feet (ft)</option>
+                      <option value="yard">Yards (yd)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label>To</label>
+                    <select id="convert-to">
+                      <option value="inch">Inches (in)</option>
+                      <option value="foot">Feet (ft)</option>
+                      <option value="yard">Yards (yd)</option>
+                      <option value="mm">Millimeters (mm)</option>
+                      <option value="cm">Centimeters (cm)</option>
+                      <option value="m">Meters (m)</option>
+                    </select>
+                  </div>
+                  <div style="grid-column: 1 / -1">
+                    <label>Value</label>
+                    <input type="number" id="convert-value" step="any" value="1" style="width:100%;padding:12px;border-radius:var(--radius-sm);border:1px solid var(--dusty-rose)">
+                  </div>
+                </div>
+              </form>
+              <div id="convert-result" class="yarn-result" style="margin-top:12px;padding:12px">1 mm = 0.039 in</div>
+            </article>
+            <article class="card tool-card" id="recommendations-card">
+              <h3>✨ For You</h3>
+              <div id="personal-recommendations"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- STASH -->
+      <section id="view-stash" class="view" data-view="stash">
+        <div class="view-header">
+          <h1>My Yarn Stash</h1>
+          <p>Manage your beautiful yarn collection</p>
+        </div>
+        <div id="stash-root"></div>
+      </section>
+
+      <!-- COUNTERS -->
+      <section id="view-counters" class="view" data-view="counters">
+        <div class="view-header">
+          <h1>Stitch Counters</h1>
+          <p>Track progress for multiple projects</p>
+        </div>
+        <div id="counters-root"></div>
+      </section>
+
+      <!-- GLOSSARY -->
+      <section id="view-glossary" class="view" data-view="glossary">
+        <div class="view-header">
+          <h1>Glossary</h1>
+          <p>Dictionary of fiber arts terms and abbreviations</p>
+        </div>
+        <div id="glossary-root"></div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section id="view-settings" class="view" data-view="settings">
+        <div class="view-header">
+          <h1>Settings</h1>
+          <p>Preferences and daily reminders</p>
+        </div>
+        <div id="settings-root"></div>
+      </section>
+
+      <!-- PROJECT DETAIL (dynamic) -->
+      <section id="view-project" class="view" data-view="project">
+        <div id="project-detail-root"></div>
+      </section>
+
+      <!-- STITCH DETAIL (dynamic) -->
+      <section id="view-stitch-detail" class="view" data-view="stitch-detail">
+        <div id="stitch-detail-root"></div>
+      </section>
+    </main>
+
+    <!-- Bottom navigation -->
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button type="button" class="nav-item active" data-nav="home" aria-current="page">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button type="button" class="nav-item" data-nav="learn">
+        <span class="nav-icon">📚</span>
+        <span class="nav-label">Learn</span>
+      </button>
+      <button type="button" class="nav-item" data-nav="stitches">
+        <span class="nav-icon">🪡</span>
+        <span class="nav-label">Stitches</span>
+      </button>
+      <button type="button" class="nav-item" data-nav="patterns">
+        <span class="nav-icon">🧶</span>
+        <span class="nav-label">Patterns</span>
+      </button>
+      <button type="button" class="nav-item nav-more" id="nav-more-btn" aria-expanded="false" aria-haspopup="true">
+        <span class="nav-icon">✨</span>
+        <span class="nav-label">More</span>
+      </button>
+    </nav>
+
+    <!-- More menu sheet -->
+    <div id="more-menu" class="more-menu hidden" role="dialog" aria-label="More features">
+      <div class="more-menu-backdrop"></div>
+      <div class="more-menu-sheet card">
+        <h3>Explore Threadora</h3>
+        <div class="more-grid">
+          <button type="button" class="more-item" data-nav="amigurumi">🐻 Amigurumi</button>
+          <button type="button" class="more-item" data-nav="macrame">🪢 Macramé</button>
+          <button type="button" class="more-item" data-nav="crossstitch">❌ Cross Stitch</button>
+          <button type="button" class="more-item" data-nav="tailoring">👗 Tailoring</button>
+          <button type="button" class="more-item" data-nav="progress">📊 Progress</button>
+          <button type="button" class="more-item" data-nav="achievements">🎮 Achievements</button>
+          <button type="button" class="more-item" data-nav="planner">🧺 Planner</button>
+          <button type="button" class="more-item" data-nav="craftmode">📱 Craft Mode</button>
+          <button type="button" class="more-item" data-nav="gallery">🌍 Gallery</button>
+          <button type="button" class="more-item" data-nav="tools">🧵 Tools</button>
+          <button type="button" class="more-item" data-nav="glossary">📖 Glossary</button>
+          <button type="button" class="more-item" data-nav="stash">🧶 My Stash</button>
+          <button type="button" class="more-item" data-nav="counters">🔢 Counters</button>
+          <button type="button" class="more-item" data-nav="settings">⚙️ Settings</button>
+          <button type="button" class="more-item" id="btn-theme-toggle">🌙 Dark Mode</button>
+        </div>
+        <button type="button" class="btn btn-ghost btn-block more-close">Close</button>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <!-- PWA Install Popup -->
+    <div id="pwa-install-popup" class="pwa-popup hidden" role="dialog" aria-labelledby="pwa-title">
+      <div class="pwa-popup-content card">
+        <div class="pwa-popup-header">
+          <span class="pwa-popup-icon">🧶</span>
+          <h2 id="pwa-title">Install Threadora</h2>
+        </div>
+        <ul class="pwa-benefits">
+          <li>✨ Faster access from home screen</li>
+          <li>🧶 Full stitch library offline</li>
+          <li>📱 Distraction-free craft mode</li>
+          <li>🔥 Keep your streak anywhere</li>
+        </ul>
+        <div class="pwa-popup-actions">
+          <button type="button" id="btn-pwa-install" class="btn btn-primary btn-block">Install Now</button>
+          <button type="button" id="btn-pwa-later" class="btn btn-ghost btn-block">Maybe Later</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+
+  <!-- App modules -->
+  <script src="firebase.js"></script>
+  <script src="auth.js"></script>
+  <script src="mobile.js"></script>
+  <script src="progress.js"></script>
+  <script src="dashboard.js"></script>
+  <script src="glossary.js"></script>
+  <script src="learning.js"></script>
+  <script src="stitchlibrary.js"></script>
+  <script src="patterns.js"></script>
+  <script src="projects.js"></script>
+  <script src="amigurumi.js"></script>
+  <script src="macrame.js"></script>
+  <script src="embroidery.js"></script>
+  <script src="tailoring.js"></script>
+  <script src="crossstitch.js"></script>
+  <script src="planner.js"></script>
+  <script src="achievements.js"></script>
+  <script src="gallery.js"></script>
+  <script src="craftmode.js"></script>
+  <script src="yarnstash.js"></script>
+  <script src="counters.js"></script>
+  <script src="settings.js"></script>
+  <script src="glossary.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

@@ -30,10 +30,6 @@ const ThreadoraMobile = (function () {
     
     const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
 
-    // Check if user has dismissed the install prompt
-    const dismissedKey = 'threadora_install_dismissed';
-    const wasDismissed = localStorage.getItem(dismissedKey);
-
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       deferredPrompt = e;
@@ -43,8 +39,8 @@ const ThreadoraMobile = (function () {
         installBtn.classList.remove('hidden');
       }
 
-      // Show popup after a short delay if not dismissed
-      if (popup && !isStandalone && !wasDismissed) {
+      // Show popup after a short delay on every visit
+      if (popup && !isStandalone) {
         setTimeout(() => {
           popup.classList.remove('hidden');
         }, 2000);
@@ -68,43 +64,14 @@ const ThreadoraMobile = (function () {
 
     popupLaterBtn?.addEventListener('click', () => {
       popup?.classList.add('hidden');
-      localStorage.setItem(dismissedKey, 'true');
     });
 
     window.addEventListener('appinstalled', () => {
       installBtn?.classList.add('hidden');
       popup?.classList.add('hidden');
       deferredPrompt = null;
-      localStorage.removeItem(dismissedKey);
       ThreadoraApp?.showToast('Threadora installed! 🧶');
     });
-
-    // Fallback: Show install prompt if beforeinstallprompt doesn't fire after 3 seconds
-    // and we're not in standalone mode and not previously dismissed
-    if (!isStandalone && !wasDismissed && !deferredPrompt) {
-      setTimeout(() => {
-        if (!deferredPrompt && popup && popup.classList.contains('hidden')) {
-          // Show fallback popup with manual install instructions
-          const popupContent = popup.querySelector('.pwa-popup-content');
-          if (popupContent) {
-            const actions = popup.querySelector('.pwa-popup-actions');
-            if (actions) {
-              actions.innerHTML = `
-                <p style="font-size:0.85rem;color:var(--text);margin-bottom:12px">
-                  To install: Tap the <strong>Share</strong> button in your browser, then select <strong>Add to Home Screen</strong>.
-                </p>
-                <button type="button" id="btn-pwa-later" class="btn btn-ghost btn-block">Maybe Later</button>
-              `;
-              document.getElementById('btn-pwa-later')?.addEventListener('click', () => {
-                popup?.classList.add('hidden');
-                localStorage.setItem(dismissedKey, 'true');
-              });
-            }
-          }
-          popup.classList.remove('hidden');
-        }
-      }, 3000);
-    }
   }
 
   function debounce(fn, ms) {

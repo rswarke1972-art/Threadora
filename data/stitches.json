@@ -26,6 +26,7 @@
       "category": "crochet",
       "difficulty": "beginner",
       "emoji": "🧶",
+      "video": "videos/Single-Crochet.mp4",
       "steps": [
         "Insert hook into next stitch.",
         "Yarn over, pull up a loop (2 loops on hook).",
@@ -41,6 +42,7 @@
       "category": "crochet",
       "difficulty": "beginner",
       "emoji": "🪡",
+      "video": "videos/Double-Crochet.mp4",
       "steps": [
         "Yarn over, insert hook into stitch.",
         "Yarn over, pull up a loop (3 loops on hook).",
@@ -57,6 +59,7 @@
       "category": "crochet",
       "difficulty": "intermediate",
       "emoji": "✨",
+      "video": "videos/Treble-Crochet.mp4",
       "steps": [
         "Yarn over twice, insert hook into stitch.",
         "Yarn over, pull up a loop (4 loops on hook).",
@@ -74,6 +77,7 @@
       "category": "crochet",
       "difficulty": "intermediate",
       "emoji": "🟪",
+      "video": "videos/Granny-Square.mp4",
       "steps": [
         "Chain 4, slip stitch to form ring (or magic ring).",
         "Round 1: Ch 3, 2 dc in ring, ch 2, (3 dc, ch 2) three times, join.",
@@ -91,6 +95,7 @@
       "category": "knitting",
       "difficulty": "beginner",
       "emoji": "🧵",
+      "video": "videos/Knit-Stitch.mp4",
       "steps": [
         "Hold needle with cast-on stitches in left hand.",
         "Insert right needle into first stitch front to back.",
@@ -107,6 +112,7 @@
       "category": "knitting",
       "difficulty": "beginner",
       "emoji": "🪢",
+      "video": "videos/Purl-Stitch.mp4",
       "steps": [
         "Bring yarn to front of work.",
         "Insert right needle into first stitch back to front.",
@@ -123,6 +129,7 @@
       "category": "knitting",
       "difficulty": "advanced",
       "emoji": "🔗",
+      "video": "videos/Cable-Knitting.mp4",
       "steps": [
         "Work background in stockinette or reverse stockinette.",
         "When cable row arrives, slip 2-4 stitches to cable needle.",
@@ -140,6 +147,7 @@
       "category": "embroidery",
       "difficulty": "beginner",
       "emoji": "💫",
+      "video": "videos/Satin-Stitch.mp4",
       "steps": [
         "Outline shape with backstitch or split stitch.",
         "Bring needle up at one edge of shape.",
@@ -157,6 +165,7 @@
       "category": "embroidery",
       "difficulty": "beginner",
       "emoji": "🌿",
+      "video": "videos/Stem-Stitch.mp4",
       "steps": [
         "Bring needle up at start of line.",
         "Insert needle slightly ahead and to the side, pull through.",
@@ -173,6 +182,7 @@
       "category": "embroidery",
       "difficulty": "intermediate",
       "emoji": "⚫",
+      "video": "videos/French-Knot.mp4",
       "steps": [
         "Bring needle up where knot is wanted.",
         "Wrap thread around needle 2-3 times (not too tight).",
@@ -190,6 +200,7 @@
       "category": "embroidery",
       "difficulty": "beginner",
       "emoji": "🌸",
+      "video": "videos/Lazy-Daisy.mp4",
       "steps": [
         "Bring needle up at petal base.",
         "Insert needle at petal tip, leave loop on surface.",
@@ -207,6 +218,7 @@
       "category": "macrame",
       "difficulty": "beginner",
       "emoji": "🪢",
+      "video": "videos/Square-Knot.mp4",
       "steps": [
         "Mount 4 cords on dowel — outer two are working cords.",
         "Left working cord goes over center, under right working cord.",
@@ -224,6 +236,7 @@
       "category": "macrame",
       "difficulty": "beginner",
       "emoji": "🌀",
+      "video": "videos/Spiral-Knot.mp4",
       "steps": [
         "Use 4 cords — 2 center fillers, 2 working cords.",
         "Repeat only the FIRST half of a square knot many times.",
@@ -240,6 +253,7 @@
       "category": "macrame",
       "difficulty": "intermediate",
       "emoji": "〰️",
+      "video": "videos/Half-Hitch.mp4",
       "steps": [
         "One cord is the filler (held taut).",
         "Working cord passes over filler, loop around, up through.",

@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Fiber Arts Learning Paths
  */
@@ -80,4 +79,3 @@ const ThreadoraLearning = (function () {
 
   return { init, render, setActiveCategory };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Interactive Stitch Library
  */
@@ -34,7 +33,15 @@ const ThreadoraStitchLibrary = (function () {
     const list = filterStitches();
     const cards = list.map((s) => `
       <article class="item-card" data-stitch="${s.id}">
+        ${s.video ? `
+        <div class="item-card-visual" style="padding:0;overflow:hidden">
+          <video muted loop playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;display:block">
+            <source src="${s.video}" type="video/mp4">
+          </video>
+        </div>
+        ` : `
         <div class="item-card-visual">${s.emoji}</div>
+        `}
         <div class="item-card-body">
           <h3>${ThreadoraGlossary.highlightText(s.name, searchQuery)}</h3>
           <div class="item-meta">
@@ -64,6 +71,16 @@ const ThreadoraStitchLibrary = (function () {
     });
 
     root.querySelectorAll('.item-card').forEach((card) => {
+      const video = card.querySelector('video');
+      if (video) {
+        card.addEventListener('mouseenter', () => {
+          video.play().catch(() => {});
+        });
+        card.addEventListener('mouseleave', () => {
+          video.pause();
+          video.currentTime = 0;
+        });
+      }
       card.addEventListener('click', () => openDetail(card.dataset.stitch));
     });
   }
@@ -95,14 +112,15 @@ const ThreadoraStitchLibrary = (function () {
         </div>
       </div>
       ${stitch.video ? `
-      <div class="card">
-        <h3 class="card-title">Tutorial Video</h3>
-        <video controls style="width:100%;max-height:300px;border-radius:var(--radius-md)">
+      <div class="card" style="padding:0;overflow:hidden;border-radius:var(--radius-md);margin-bottom:16px">
+        <video controls style="width:100%;max-height:300px;display:block">
           <source src="${stitch.video}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
       </div>
-      ` : ''}
+      ` : `
+      <div class="stitch-animation" aria-hidden="true">${stitch.emoji}</div>
+      `}
       <div class="card">
         <h3 class="card-title">Step-by-Step</h3>
         <ol class="step-list">${steps}</ol>
@@ -132,4 +150,3 @@ const ThreadoraStitchLibrary = (function () {
 
   return { init, render, openDetail, getStitches: () => stitches };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

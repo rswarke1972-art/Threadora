@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Cross Stitch Designer (image → grid)
  */
@@ -161,4 +160,3 @@ const ThreadoraCrossStitch = (function () {
 
   return { render };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

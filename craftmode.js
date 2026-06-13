@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Craft Mode (mobile-friendly hands-busy mode)
  */
@@ -233,4 +232,3 @@ const ThreadoraCraftMode = (function () {
 
   return { render, startTutorial, isActive };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

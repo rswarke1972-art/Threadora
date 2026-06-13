@@ -33,4 +33,3 @@ const ThreadoraEmbroidery = (function () {
 
   return { render, featured };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

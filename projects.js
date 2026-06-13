@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Project detail pages & Timer
  */
@@ -51,9 +50,8 @@ const ThreadoraProjects = (function () {
         <button type="button" class="btn btn-ghost" id="project-back">← Back</button>
       </div>
       ${p.video ? `
-      <div class="card" style="margin-bottom:16px">
-        <h3 class="card-title">Tutorial Video</h3>
-        <video controls style="width:100%;max-height:300px;border-radius:var(--radius-md)">
+      <div class="card" style="padding:0;overflow:hidden;border-radius:var(--radius-md);margin-bottom:16px">
+        <video controls style="width:100%;max-height:300px;display:block">
           <source src="${p.video}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -61,7 +59,7 @@ const ThreadoraProjects = (function () {
       ` : `
       <div class="item-card-visual" style="border-radius:var(--radius);margin-bottom:16px;font-size:5rem">${p.emoji}</div>
       `}
-      <h1 style="font-family:var(--font-heading);font-size:2rem;color:var(--brown)">${p.name}</h1>
+      <h1 style="font-family:var(--font-heading);font-size:2rem;color:var(--brown)">${p.emoji} ${p.name}</h1>
       <div class="item-meta" style="margin:12px 0">
         <span class="badge badge-${p.difficulty}">${p.difficulty}</span>
         <span>⏱ ${p.time}</span>
@@ -208,4 +206,3 @@ const ThreadoraProjects = (function () {
 
   return { load, save, openPattern };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

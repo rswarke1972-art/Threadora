@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Glossary System
  */
@@ -74,5 +73,4 @@ const ThreadoraGlossary = (function () {
 
   // Export highlight function so other modules can use it
   return { render, highlightText };
-df174df857e2f7c611ffee223659f82a230b668b
 })();

@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Skill progress tracking
  */
@@ -56,7 +55,6 @@ const ThreadoraProgress = (function () {
   }
 
   function markStitchViewed(stitchId) {
-    if (!data) data = {};
     if (!data.stitchesViewed) data.stitchesViewed = [];
     if (!data.stitchesViewed.includes(stitchId)) {
       data.stitchesViewed.push(stitchId);
@@ -65,7 +63,6 @@ const ThreadoraProgress = (function () {
   }
 
   function savePattern(patternId) {
-    if (!data) data = {};
     if (!data.patternsSaved) data.patternsSaved = [];
     if (!data.patternsSaved.includes(patternId)) {
       data.patternsSaved.push(patternId);
@@ -111,4 +108,3 @@ const ThreadoraProgress = (function () {
     markStitchViewed, savePattern, render
   };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

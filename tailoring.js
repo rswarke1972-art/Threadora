@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Sewing & Tailoring Academy
  */
@@ -66,4 +65,3 @@ const ThreadoraTailoring = (function () {
 
   return { render };
 })();
-df174df857e2f7c611ffee223659f82a230b668b

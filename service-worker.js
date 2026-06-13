@@ -1,116 +1,70 @@
-
-// ============================================
-// MINDHAVEN - Service Worker for PWA
-// ============================================
-
-const CACHE_NAME = 'mindhaven-v2.0.0';
-const urlsToCache = [
-    './',
-    './index.html',
-    './styles.css',
-    './manifest.json',
-    './icons/icon-192.png',
-    './icons/icon-512.png',
-    './app.js',
-    './dashboard.js',
-    './checkin.js',
-    './mentalhealth.js',
-    './coping.js',
-    './calmspace.js',
-    './journal.js',
-    './gratitude.js',
-    './moodcalendar.js',
-    './dailycheckin.js',
-    './streaks.js',
-    './breathing.js',
-    './cbt.js',
-    './triggers.js',
-    './sleep.js',
-    './reflection.js',
-    './recommendations.js',
-    './resources.js',
-    './insights.js',
-    './crisis.js',
-    './achievements.js',
-    './search.js',
-    './settings.js',
-    './mobile.js',
-    './lowenergy.js',
-    './emergency.js',
-    './assessment.js',
-    './goals.js',
-    './reminders.js',
-    './guidedjournal.js',
-    './patterns.js',
-    './support.js',
-    './pwa-install.js',
-    './shortcuts.js',
-    './swipe.js'
+const CACHE_NAME = 'threadora-cache-v1';
+const ASSETS_TO_CACHE = [
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './auth.js',
+  './firebase.js',
+  './mobile.js',
+  './progress.js',
+  './dashboard.js',
+  './learning.js',
+  './stitchlibrary.js',
+  './patterns.js',
+  './projects.js',
+  './amigurumi.js',
+  './macrame.js',
+  './embroidery.js',
+  './tailoring.js',
+  './crossstitch.js',
+  './planner.js',
+  './achievements.js',
+  './gallery.js',
+  './craftmode.js',
+  './data/learning.json',
+  './data/patterns.json',
+  './data/stitches.json',
+  './data/achievements.json',
+  'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap'
 ];
 
-// Install Service Worker
 self.addEventListener('install', (event) => {
-    event.waitUntil(
-        caches.open(CACHE_NAME)
-            .then((cache) => {
-                console.log('Opened cache');
-                return cache.addAll(urlsToCache);
-            })
-    );
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(ASSETS_TO_CACHE))
+      .then(() => self.skipWaiting())
+  );
 });
 
-// Activate Service Worker
 self.addEventListener('activate', (event) => {
-    event.waitUntil(
-        caches.keys().then((cacheNames) => {
-            return Promise.all(
-                cacheNames.map((cacheName) => {
-                    if (cacheName !== CACHE_NAME) {
-                        console.log('Deleting old cache:', cacheName);
-                        return caches.delete(cacheName);
-                    }
-                })
-            );
+  event.waitUntil(
+    caches.keys().then((cacheNames) => {
+      return Promise.all(
+        cacheNames.map((cache) => {
+          if (cache !== CACHE_NAME) return caches.delete(cache);
         })
-    );
-    
-    // Take control of all pages immediately
-    return self.clients.claim();
+      );
+    }).then(() => self.clients.claim())
+  );
 });
 
-// Fetch Service Worker
 self.addEventListener('fetch', (event) => {
-    event.respondWith(
-        caches.match(event.request)
-            .then((response) => {
-                // Cache hit - return response
-                if (response) {
-                    return response;
-                }
+  if (event.request.method !== 'GET') return;
+  
+  event.respondWith(
+    caches.match(event.request).then((cachedResponse) => {
+      if (cachedResponse) return cachedResponse;
 
-                // Clone the request
-                const fetchRequest = event.request.clone();
-
-                return fetch(fetchRequest).then((response) => {
-                    // Check if valid response
-                    if (!response || response.status !== 200 || response.type !== 'basic') {
-                        return response;
-                    }
-
-                    // Clone the response
-                    const responseToCache = response.clone();
-
-                    caches.open(CACHE_NAME)
-                        .then((cache) => {
-                            cache.put(event.request, responseToCache);
-                        });
-
-                    return response;
-                }).catch(() => {
-                    // If fetch fails, try to return from cache
-                    return caches.match(event.request);
-                });
-            })
-    );
+      return fetch(event.request).then((networkResponse) => {
+        // Cache dynamic assets if needed
+        return networkResponse;
+      }).catch(() => {
+        // Offline fallback
+        if (event.request.headers.get('accept').includes('text/html')) {
+          return caches.match('./index.html');
+        }
+      });
+    })
+  );
 });
-df174df857e2f7c611ffee223659f82a230b668b

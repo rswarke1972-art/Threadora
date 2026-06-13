@@ -1,4 +1,3 @@
-
 /**
  * Threadora — Multi-Project Stitch Counters
  */
@@ -116,5 +115,4 @@ const ThreadoraCounters = (function () {
   }
 
   return { load, save, render };
-df174df857e2f7c611ffee223659f82a230b668b
 })();
